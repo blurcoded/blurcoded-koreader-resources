@@ -41,6 +41,8 @@ return {
 
 ## The palette widget
 
+For now it only reads palettes. It doesn't create or edit them on the device; to add or change a palette, edit its file here and copy it over.
+
 It does three things:
 
 1. **Copy:** tap a color to copy its hex code to KOReader's clipboard and show a short "copied" banner (using the toast widget).
@@ -53,7 +55,6 @@ It does three things:
 - Night mode inverts colors, so check each palette with it on.
 - Make sure colors differ in brightness, not just hue, so they stay readable in grayscale or when faded.
 
-## Still to decide
+## Installing
 
-- Where palettes are installed on the device.
-- Whether the widget only reads palettes, or can also create and edit them on the device.
+Copy palette files to `.adds/koreader/palettes/` on the device. The widget loads every `.lua` file in that folder.

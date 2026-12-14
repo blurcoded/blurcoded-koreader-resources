@@ -53,6 +53,7 @@ Paths are relative to the Kobo's root (`/mnt/onboard/` when connected over USB).
 |---|---|
 | Fonts | `fonts/` (Kobo-wide) or `.adds/koreader/fonts/` |
 | Sleep screens | Any folder; point KOReader's *Screen → Sleep screen → Wallpaper* setting at it |
+| Color palettes | `.adds/koreader/palettes/` |
 | Icons | `.adds/koreader/icons/` (files override built-ins by name) |
 | Patches | `.adds/koreader/patches/` — restart KOReader to apply |
 | Widgets | Bundled inside the plugin/patch that uses them |
