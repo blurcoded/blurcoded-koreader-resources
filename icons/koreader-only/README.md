@@ -1,0 +1,1 @@
+# KOReader-only icon sets

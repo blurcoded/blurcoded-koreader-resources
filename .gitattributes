@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.lua  text eol=lf
+*.md   text eol=lf
+*.ttf  binary
+*.otf  binary
+*.woff binary
+*.woff2 binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.bmp  binary
