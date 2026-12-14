@@ -68,8 +68,8 @@ Exact paths can vary by install method — check before copying.
 
 ## Licensing
 
-- Original code (patches, widgets): _TBD_.
-- Fonts, icons and images keep their original licenses; see each item's folder.
+- My own work (patches, widgets, palettes): [MIT](LICENSE).
+- Third-party fonts, icons and images are **not** covered by the MIT license. They keep their original licenses, which are included in each item's folder.
 
 ## Credits
 

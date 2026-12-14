@@ -1,6 +1,8 @@
 # Widgets
 
-Standalone, reusable Lua UI components meant to be `require`d from plugins or patches.
+Standalone, reusable Lua UI components, kept here as one shared library.
+
+They are not installed on their own. When a plugin needs a widget, a patch for that plugin copies or bundles it in. This folder is the one master copy; update widgets here first, then refresh the patches that use them.
 
 | Folder | Component |
 |---|---|
