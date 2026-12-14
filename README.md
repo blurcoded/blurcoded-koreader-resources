@@ -22,7 +22,7 @@ Includes fonts, sleep screens, icons, color palettes, Lua patches and reusable w
 │   ├── full-sets/             #   KOReader + plugins, complete
 │   ├── koreader-only/         #   KOReader built-in icons only
 │   └── koreader-plus-plugins/ #   KOReader + specific plugins
-├── color-palettes/            # Palettes (format TBD)
+├── color-palettes/            # Palettes (Lua files)
 ├── patches/                   # KOReader user patches (Lua)
 │   ├── koreader/              #   standalone patches to KOReader itself
 │   └── plugins/               #   patches to existing plugins
